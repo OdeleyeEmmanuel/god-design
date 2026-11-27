@@ -1,12 +1,16 @@
-GOD DESIGN — EDITORIAL COLLECTION WEBSITE
+GOD DESIGN — COLLECTION 001 WEBSITE
 
-PHONE UPLOAD
-1. Download and extract this ZIP.
-2. Open your existing GOD DESIGN GitHub repository.
-3. Choose Add file, then Upload files.
-4. Select every file INSIDE the extracted ZIP. Do not select a containing folder.
-5. Upload to the repository root and commit the changes.
+PHONE UPLOAD INSTRUCTIONS
+1. Extract this ZIP.
+2. Select ALL files inside it (do not upload the ZIP itself).
+3. Upload every file directly into the ROOT of your existing GitHub repository.
+4. Replace files when GitHub asks.
+5. Do not put the files inside a new folder.
 
-The ZIP has no password and contains files directly at its root.
-
-The website includes the homepage, collection, bag, checkout, product imagery, payment instructions, and WhatsApp order confirmation.
+IMPORTANT
+- There is no password or password-protected page.
+- Keep all images beside the HTML files in the repository root.
+- Do not rename image files.
+- Main pages: index.html, shop.html, product.html, cart.html, checkout.html.
+- Shopping bag data is shared between pages on the same browser using local storage.
+- USD payments: use the WhatsApp link on checkout to request USD account details.
