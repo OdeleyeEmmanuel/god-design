@@ -1,0 +1,15 @@
+GOD DESIGN UPDATE
+=================
+
+Updated catalogue prices:
+- The Signature Shorts: NGN 35,000
+- The Contrast Tank: NGN 30,000
+- The Signature Cap: unchanged at NGN 24,599
+
+Homepage tank image:
+- Homepage hero and featured tank use tank-white-cut.png.
+- This is the white tank with red neckline and red armhole/shoulder trim,
+  matching the white colourway shown in the supplied reference image.
+
+Prices are sourced from products.js and flow through the product, cart,
+and checkout displays that use the shared catalogue.

@@ -1,5 +1,5 @@
-const CACHE='god-design-collection-001-v4';
-const CORE=['./','index.html','shop.html','product.html','cart.html','checkout.html','store.css','products.js','store.js','product.js','cart.js','checkout.js','site.js','god-design-emblem-cropped.png','god-design-full-logo.png','hero-campaign.jpg','hero-campaign-mobile.jpg','shorts-black-cut.png','tank-white-cut.png','red-visor-product-cut.png','black-visor-product-cut.png','favicon.svg'];
+const CACHE='god-design-collection-001-v5';
+const CORE=['./','index.html','shop.html','product.html','cart.html','checkout.html','store.css','products.js','store.js','product.js','cart.js','checkout.js','site.js','god-design-emblem-cropped.png','god-design-full-logo.png','hero-campaign.jpg','hero-campaign-mobile.jpg','hero-products-redesigned.png','shorts-black-cut.png','tank-white-cut.png','red-visor-product-cut.png','black-visor-product-cut.png','favicon.svg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWith(caches.match(e.request).then(hit=>hit||fetch(e.request).then(res=>{const copy=res.clone();caches.open(CACHE).then(c=>c.put(e.request,copy));return res;}).catch(()=>caches.match('index.html'))));});
